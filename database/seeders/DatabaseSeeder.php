@@ -249,5 +249,7 @@ Staff: shift logs and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
